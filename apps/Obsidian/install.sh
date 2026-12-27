@@ -1,7 +1,7 @@
 #!/data/data//com.xodos/files/usr/bin/bash
 
 supported_arch="arm64"
-version="v1.15.1"
+version="v1.16.2"
 app_type="distro"
 supported_distro="all"
 # working_dir="${distro_path}/opt/AppImageLauncher"
